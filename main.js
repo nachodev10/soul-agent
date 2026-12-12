@@ -35,15 +35,29 @@
   setInterval(paintSky, 5 * 60 * 1000);
 
   const tabs = document.querySelectorAll('[role="tab"]');
-  tabs.forEach((tab) =>
-    tab.addEventListener('click', () => {
-      tabs.forEach((other) => {
-        const selected = other === tab;
-        other.setAttribute('aria-selected', String(selected));
-        document.getElementById(other.getAttribute('aria-controls')).hidden = !selected;
-      });
-    }),
-  );
+  const selectTab = (tab) =>
+    tabs.forEach((other) => {
+      const selected = other === tab;
+      other.setAttribute('aria-selected', String(selected));
+      document.getElementById(other.getAttribute('aria-controls')).hidden = !selected;
+    });
+  tabs.forEach((tab) => tab.addEventListener('click', () => selectTab(tab)));
+
+  /* Cada botón de descarga de la portada abre su pestaña en "Instalar". */
+  document
+    .querySelectorAll('[data-download-tab]')
+    .forEach((link) =>
+      link.addEventListener('click', () =>
+        selectTab(document.getElementById(link.dataset.downloadTab)),
+      ),
+    );
+
+  /* En Windows, la portada y las pestañas muestran primero la descarga para Windows. */
+  const platform = navigator.userAgentData?.platform || navigator.platform || navigator.userAgent;
+  if (/^win/i.test(platform) || /Windows NT/.test(navigator.userAgent)) {
+    document.querySelector('.downloads').classList.add('windows-first');
+    selectTab(document.getElementById('tab-windows'));
+  }
 
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));

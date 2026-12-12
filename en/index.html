@@ -58,7 +58,7 @@
   <main>
     <div class="hero wrap">
       <div class="hero-grid" aria-hidden="true"></div>
-      <span class="eyebrow">Preview release</span>
+      <span class="eyebrow">Beta</span>
       <h1 aria-label="The agent for your business">
         <span class="split" aria-hidden="true">The agent for</span>
         <span class="rotator" aria-hidden="true" data-words="your business|your hotel|your shop|your clinic|your office|your team"
@@ -67,22 +67,54 @@
       </h1>
       <p class="lead">Soul has its own computer. It chases invoices, answers reviews and prepares your reports. It runs on your machine, with the model you choose, and asks before it acts.</p>
       <div class="cta">
-        <a class="btn btn-ink" href="#instalar">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
+        <div class="downloads">
+          <a
+            class="btn btn-ink dl"
+            href="#instalar"
+            data-download-tab="tab-mac"
+            aria-label="Download for Mac"
           >
-            <path d="M12 4v11" />
-            <path d="m7 11 5 5 5-5" />
-            <path d="M5 20h14" />
-          </svg>
-          Download for Mac
-        </a>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 4v11" />
+              <path d="m7 11 5 5 5-5" />
+              <path d="M5 20h14" />
+            </svg>
+            <span class="dl-text"
+              ><span class="dl-pre">Download for</span> <span class="dl-os">Mac</span></span
+            >
+          </a>
+          <a
+            class="btn btn-ink dl"
+            href="#instalar"
+            data-download-tab="tab-windows"
+            aria-label="Download for Windows"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 4v11" />
+              <path d="m7 11 5 5 5-5" />
+              <path d="M5 20h14" />
+            </svg>
+            <span class="dl-text"
+              ><span class="dl-pre">Download for</span> <span class="dl-os">Windows</span></span
+            >
+          </a>
+        </div>
         <a class="btn btn-solid" href="https://github.com/nachodev10/soul-agent" data-repo>
           <svg
             viewBox="0 0 24 24"
@@ -103,6 +135,7 @@
         Free · Apache 2.0 license ·
         <a href="#instalar">Every way to install</a>
       </p>
+      <p class="beta-note" role="note">Soul is in beta: it may have bugs and change without notice. Review what it proposes before you approve it, and don't rely on it for critical work yet.</p>
 
       <div class="demo glass rise" aria-label="Example conversation with Soul">
         <p class="msg me step">What's left over from yesterday?</p>
@@ -342,12 +375,21 @@
       <div class="wrap">
         <div class="head rise">
           <h2>Install it in minutes</h2>
-          <p>On your Mac, or on your own server so it works all day.</p>
+          <p>On your Mac or Windows PC, or on your own server so it works all day.</p>
         </div>
         <div class="install glass rise">
           <div class="seg" role="tablist" aria-label="How to install">
             <button type="button" role="tab" aria-selected="true" aria-controls="mac" id="tab-mac">
               Mac
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="windows"
+              id="tab-windows"
+            >
+              Windows
             </button>
             <button
               type="button"
@@ -398,6 +440,46 @@
               </li>
             </ol>
             <p class="req">You need macOS 14 or later, on a Mac with Apple silicon, and about 20 GB of free space.</p>
+          </div>
+
+          <div id="windows" role="tabpanel" aria-labelledby="tab-windows" hidden>
+            <ol class="steps">
+              <li class="glass-2">
+                <div>
+                  <b>Download Soul</b>
+                  <p>An installer of about 330 MB. The first time you open it, it downloads its private computer, about 1.3 GB.</p>
+                  <a class="btn btn-ink" href="https://github.com/nachodev10/soul-agent/releases/latest/download/soul-agent-os-setup-x64.exe" data-download-windows>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M12 4v11" />
+                      <path d="m7 11 5 5 5-5" />
+                      <path d="M5 20h14" />
+                    </svg>
+                    Download for Windows
+                  </a>
+                </div>
+              </li>
+              <li class="glass-2">
+                <div>
+                  <b>Install it</b>
+                  <p>Open the installer. If you see “Windows protected your PC”, choose “More info” and then “Run anyway”. If it asks to turn on WSL, accept and restart. You only need to do this once.</p>
+                </div>
+              </li>
+              <li class="glass-2">
+                <div>
+                  <b>Choose its model</b>
+                  <p>Sign in with your ChatGPT plan, paste a key from your AI provider or use a local model like Ollama. Then say hello.</p>
+                </div>
+              </li>
+            </ol>
+            <p class="req">You need Windows 11 on a 64-bit Intel or AMD PC, with virtualization turned on and about 20 GB of free space.</p>
           </div>
 
           <div id="server" role="tabpanel" aria-labelledby="tab-server" hidden>
@@ -456,11 +538,11 @@
           </details>
           <details class="glass rise spot">
             <summary>Does it work when my laptop is closed?</summary>
-            <p>On your Mac it works while the app is open or tucked into the menu bar. If you quit it or the Mac sleeps, it waits. To keep it working all day, install it on a server.</p>
+            <p>On your computer it works while the app is open or tucked into the Mac menu bar or next to the Windows clock. If you quit it or the computer sleeps, it waits. To keep it working all day, install it on a server.</p>
           </details>
           <details class="glass rise spot">
             <summary>Do I need to know how to code?</summary>
-            <p>No. On a Mac it installs like any app and you talk to it like a person. We'll help you with the server.</p>
+            <p>No. On a Mac or on Windows it installs like any app and you talk to it like a person. We'll help you with the server.</p>
           </details>
         </div>
       </div>

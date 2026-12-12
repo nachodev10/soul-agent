@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/nachodev10/soul-agent/releases/latest/download/soul-agent-os-arm64.dmg"><b>Descargar para Mac</b></a> ·
+  <a href="https://github.com/nachodev10/soul-agent/releases/latest/download/soul-agent-os-setup-x64.exe"><b>Descargar para Windows</b></a> ·
   <a href="https://nachodev10.github.io/soul-agent/">Ver la web</a> ·
   <a href="https://github.com/nachodev10/soul-agent/issues/new">Escribirnos</a>
 </p>
@@ -42,6 +43,15 @@ Algunos trabajos para delegar: cobrar facturas atrasadas, responder reseñas, ar
 
 Necesitas macOS 14 o posterior, en un Mac con chip de Apple, y unos 20 GB libres. El instalador pesa unos 500 MB; la primera vez que lo abres, descarga su computador privado, de unos 1,7 GB.
 
+## Instalar en Windows
+
+1. Descarga [**soul-agent-os-setup-x64.exe**](https://github.com/nachodev10/soul-agent/releases/latest/download/soul-agent-os-setup-x64.exe).
+2. Abre el instalador. Si aparece **Windows protegió su PC**, elige **Más información** y luego **Ejecutar de todas formas**. Solo se pide una vez.
+3. Si te pide activar WSL, acepta y reinicia. Después abre **Soul Agent OS** desde el menú Inicio.
+4. Elige su modelo, igual que en el Mac.
+
+Necesitas Windows 11 en un PC de 64 bits con Intel o AMD, la virtualización activada y unos 20 GB libres. El instalador pesa unos 330 MB; la primera vez que lo abres, descarga su computador privado, de unos 1,3 GB.
+
 **¿Quieres que trabaje todo el día?** Se puede instalar en un servidor. [Escríbenos](https://github.com/nachodev10/soul-agent/issues/new?title=Quiero%20instalar%20Soul%20en%20un%20servidor) y te damos el acceso.
 
 ## Preguntas frecuentes
@@ -52,11 +62,11 @@ Necesitas macOS 14 o posterior, en un Mac con chip de Apple, y unos 20 GB libres
 
 **¿Dónde quedan mis datos?** En el computador o servidor donde corre Soul. Tu proveedor de IA recibe lo que hace falta para cada tarea. Cuando conectas apps como Gmail o Slack, esos datos pasan por el servicio que las conecta.
 
-**¿Funciona con el computador cerrado?** En el Mac trabaja mientras la app está abierta o en la barra de menú. Si la cierras o el Mac se duerme, espera.
+**¿Funciona con el computador cerrado?** En tu computador trabaja mientras la app está abierta o en la barra de menú del Mac o junto al reloj de Windows. Si la cierras o el equipo se duerme, espera.
 
 **¿Puede equivocarse?** Sí, como cualquier persona nueva en el equipo. Por eso pide permiso para lo que no le autorizaste, trabaja a la vista y deja todo en la bitácora.
 
-**¿Por qué macOS muestra un aviso al abrirlo?** Porque la app todavía no está firmada con un certificado de Apple. Es un paso único.
+**¿Por qué macOS o Windows muestran un aviso al abrirlo?** Porque la app todavía no está firmada con un certificado de Apple ni de Microsoft. Es un paso único.
 
 ## Ayuda
 

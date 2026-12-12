@@ -58,7 +58,7 @@
   <main>
     <div class="hero wrap">
       <div class="hero-grid" aria-hidden="true"></div>
-      <span class="eyebrow">Versión preliminar</span>
+      <span class="eyebrow">Beta</span>
       <h1 aria-label="El agente de tu negocio">
         <span class="split" aria-hidden="true">El agente de</span>
         <span class="rotator" aria-hidden="true" data-words="tu negocio|tu hotel|tu tienda|tu clínica|tu oficina|tu equipo"
@@ -67,22 +67,54 @@
       </h1>
       <p class="lead">Soul tiene su propio computador. Cobra facturas, responde reseñas y prepara tus reportes. Corre en tu equipo, con el modelo que elijas, y te pide permiso antes de actuar.</p>
       <div class="cta">
-        <a class="btn btn-ink" href="#instalar">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.8"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
+        <div class="downloads">
+          <a
+            class="btn btn-ink dl"
+            href="#instalar"
+            data-download-tab="tab-mac"
+            aria-label="Descargar para Mac"
           >
-            <path d="M12 4v11" />
-            <path d="m7 11 5 5 5-5" />
-            <path d="M5 20h14" />
-          </svg>
-          Descargar para Mac
-        </a>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 4v11" />
+              <path d="m7 11 5 5 5-5" />
+              <path d="M5 20h14" />
+            </svg>
+            <span class="dl-text"
+              ><span class="dl-pre">Descargar para</span> <span class="dl-os">Mac</span></span
+            >
+          </a>
+          <a
+            class="btn btn-ink dl"
+            href="#instalar"
+            data-download-tab="tab-windows"
+            aria-label="Descargar para Windows"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 4v11" />
+              <path d="m7 11 5 5 5-5" />
+              <path d="M5 20h14" />
+            </svg>
+            <span class="dl-text"
+              ><span class="dl-pre">Descargar para</span> <span class="dl-os">Windows</span></span
+            >
+          </a>
+        </div>
         <a class="btn btn-solid" href="https://github.com/nachodev10/soul-agent" data-repo>
           <svg
             viewBox="0 0 24 24"
@@ -103,6 +135,7 @@
         Gratis · Licencia Apache 2.0 ·
         <a href="#instalar">Todas las formas de instalar</a>
       </p>
+      <p class="beta-note" role="note">Soul está en beta: puede tener errores y cambiar sin aviso. Revisa lo que propone antes de aprobarlo y no lo uses todavía para tareas críticas.</p>
 
       <div class="demo glass rise" aria-label="Ejemplo de conversación con Soul">
         <p class="msg me step">¿Qué quedó pendiente de ayer?</p>
@@ -342,12 +375,21 @@
       <div class="wrap">
         <div class="head rise">
           <h2>Instálalo en minutos</h2>
-          <p>En tu Mac, o en un servidor propio para que trabaje todo el día.</p>
+          <p>En tu Mac o tu PC con Windows, o en un servidor propio para que trabaje todo el día.</p>
         </div>
         <div class="install glass rise">
           <div class="seg" role="tablist" aria-label="Forma de instalar">
             <button type="button" role="tab" aria-selected="true" aria-controls="mac" id="tab-mac">
               Mac
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="windows"
+              id="tab-windows"
+            >
+              Windows
             </button>
             <button
               type="button"
@@ -398,6 +440,46 @@
               </li>
             </ol>
             <p class="req">Necesitas macOS 14 o posterior, en un Mac con chip de Apple, y unos 20 GB libres.</p>
+          </div>
+
+          <div id="windows" role="tabpanel" aria-labelledby="tab-windows" hidden>
+            <ol class="steps">
+              <li class="glass-2">
+                <div>
+                  <b>Descarga Soul</b>
+                  <p>Un instalador de unos 330 MB. La primera vez que lo abres, descarga su computador privado, de unos 1,3 GB.</p>
+                  <a class="btn btn-ink" href="https://github.com/nachodev10/soul-agent/releases/latest/download/soul-agent-os-setup-x64.exe" data-download-windows>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M12 4v11" />
+                      <path d="m7 11 5 5 5-5" />
+                      <path d="M5 20h14" />
+                    </svg>
+                    Descargar para Windows
+                  </a>
+                </div>
+              </li>
+              <li class="glass-2">
+                <div>
+                  <b>Instálalo</b>
+                  <p>Abre el instalador. Si aparece «Windows protegió su PC», elige «Más información» y luego «Ejecutar de todas formas». Si te pide activar WSL, acepta y reinicia. Solo se pide una vez.</p>
+                </div>
+              </li>
+              <li class="glass-2">
+                <div>
+                  <b>Elige su modelo</b>
+                  <p>Inicia sesión con tu plan de ChatGPT, pega la clave de tu proveedor de IA o usa un modelo local como Ollama. Después, salúdalo.</p>
+                </div>
+              </li>
+            </ol>
+            <p class="req">Necesitas Windows 11 en un PC de 64 bits con Intel o AMD, la virtualización activada y unos 20 GB libres.</p>
           </div>
 
           <div id="server" role="tabpanel" aria-labelledby="tab-server" hidden>
@@ -456,11 +538,11 @@
           </details>
           <details class="glass rise spot">
             <summary>¿Funciona con el computador cerrado?</summary>
-            <p>En tu Mac trabaja mientras la app está abierta o minimizada en la barra de menú. Si la cierras o el Mac se duerme, espera. Para que trabaje todo el día, instálalo en un servidor.</p>
+            <p>En tu computador trabaja mientras la app está abierta o minimizada en la barra de menú del Mac o junto al reloj de Windows. Si la cierras o el equipo se duerme, espera. Para que trabaje todo el día, instálalo en un servidor.</p>
           </details>
           <details class="glass rise spot">
             <summary>¿Necesito saber programar?</summary>
-            <p>No. En el Mac se instala como cualquier app y le hablas como a una persona. Para el servidor te ayudamos.</p>
+            <p>No. En el Mac o en Windows se instala como cualquier app y le hablas como a una persona. Para el servidor te ayudamos.</p>
           </details>
         </div>
       </div>

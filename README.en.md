@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/nachodev10/soul-agent/releases/latest/download/soul-agent-os-arm64.dmg"><b>Download for Mac</b></a> ·
+  <a href="https://github.com/nachodev10/soul-agent/releases/latest/download/soul-agent-os-setup-x64.exe"><b>Download for Windows</b></a> ·
   <a href="https://nachodev10.github.io/soul-agent/en/">Visit the website</a> ·
   <a href="https://github.com/nachodev10/soul-agent/issues/new">Write to us</a>
 </p>
@@ -42,6 +43,15 @@ Some jobs to hand off: chasing late invoices, answering reviews, building the we
 
 You need macOS 14 or later, on a Mac with Apple silicon, and about 20 GB of free space. The installer is about 500 MB; the first time you open it, it downloads its private computer, about 1.7 GB.
 
+## Install on Windows
+
+1. Download [**soul-agent-os-setup-x64.exe**](https://github.com/nachodev10/soul-agent/releases/latest/download/soul-agent-os-setup-x64.exe).
+2. Open the installer. If you see **Windows protected your PC**, choose **More info** and then **Run anyway**. You only need to do this once.
+3. If it asks to turn on WSL, accept and restart. Then open **Soul Agent OS** from the Start menu.
+4. Choose its model, just like on the Mac.
+
+You need Windows 11 on a 64-bit Intel or AMD PC, with virtualization turned on and about 20 GB of free space. The installer is about 330 MB; the first time you open it, it downloads its private computer, about 1.3 GB.
+
 **Want it working all day?** It can run on a server. [Write to us](https://github.com/nachodev10/soul-agent/issues/new?title=I%20want%20to%20install%20Soul%20on%20a%20server) and we'll send you access.
 
 ## Questions
@@ -52,11 +62,11 @@ You need macOS 14 or later, on a Mac with Apple silicon, and about 20 GB of free
 
 **Where does my data go?** It stays on the computer or server that runs Soul. Your AI provider receives what each task needs. When you connect apps like Gmail or Slack, that data passes through the service that connects them.
 
-**Does it work when my laptop is closed?** On your Mac it works while the app is open or in the menu bar. If you quit it or the Mac sleeps, it waits.
+**Does it work when my laptop is closed?** On your computer it works while the app is open or in the Mac menu bar or next to the Windows clock. If you quit it or the computer sleeps, it waits.
 
 **Can it make mistakes?** Yes, like anyone new on the team. That's why it asks before anything you haven't allowed, works where you can see it and logs everything.
 
-**Why does macOS show a warning when I open it?** Because the app isn't signed with an Apple certificate yet. It's a one-time step.
+**Why do macOS and Windows show a warning when I open it?** Because the app isn't signed with an Apple or Microsoft certificate yet. It's a one-time step.
 
 ## Help
 
